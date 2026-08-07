@@ -653,11 +653,6 @@ Type `yes` when prompted. Verify in the AWS Console that the EC2 instance is ter
 
 ---
 
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE) — free to use for learning and portfolio purposes.
-
----
 
 ### 🙋 Author
 
